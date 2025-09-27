@@ -129,121 +129,666 @@
         <!-- Sidebar -->
         <nav class="col-md-3 col-lg-2 dashboard-sidebar d-flex flex-column p-0">
           <div class="p-4">
-            <h4 class="mb-4">Admin</h4>
-            <a href="#" class="active"
-              ><i class="bi bi-bar-chart me-2"></i>Dashboard</a
-            >
-            <a href="#"><i class="bi bi-people me-2"></i>Manage Users</a>
-            <a href="#"><i class="bi bi-house-door me-2"></i>Manage Listings</a>
+            <h4 class="mb-4">Admin Panel</h4>
+            <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+              <button class="nav-link active text-start" id="v-pills-dashboard-tab" data-bs-toggle="pill" data-bs-target="#v-pills-dashboard" type="button" role="tab">
+                <i class="bi bi-bar-chart me-2"></i>Dashboard
+              </button>
+              <button class="nav-link text-start" id="v-pills-users-tab" data-bs-toggle="pill" data-bs-target="#v-pills-users" type="button" role="tab">
+                <i class="bi bi-people me-2"></i>Manage Users
+              </button>
+              <button class="nav-link text-start" id="v-pills-listings-tab" data-bs-toggle="pill" data-bs-target="#v-pills-listings" type="button" role="tab">
+                <i class="bi bi-house-door me-2"></i>Manage Listings
+              </button>
+              <button class="nav-link text-start" id="v-pills-analytics-tab" data-bs-toggle="pill" data-bs-target="#v-pills-analytics" type="button" role="tab">
+                <i class="bi bi-graph-up me-2"></i>Analytics
+              </button>
+            </div>
           </div>
         </nav>
         <!-- Main Content -->
         <main class="col-md-9 col-lg-10 dashboard-content">
-          <h3 class="mb-4">Admin Dashboard</h3>
-          <div class="row g-4 mb-4">
-            <div class="col-md-4">
-              <div class="card p-3 text-center">
-                <div class="text-primary" style="font-size: 2rem">
-                  <i class="bi bi-people"></i>
+          <!-- Tab Content -->
+          <div class="tab-content" id="v-pills-tabContent">
+            <!-- Dashboard Tab -->
+            <div class="tab-pane fade show active" id="v-pills-dashboard" role="tabpanel">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                  <h3>Admin Dashboard</h3>
+                  <p class="text-muted mb-0">Monitor platform performance and analytics</p>
                 </div>
-                <div class="fw-bold">Total Users</div>
-                <div class="fs-4">120</div>
+              </div>
+
+              <!-- Platform Stats -->
+              <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-primary mb-2">
+                      <i class="bi bi-people fs-2"></i>
+                    </div>
+                    <h4 class="mb-1">1,247</h4>
+                    <small class="text-muted">Total Users</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-success mb-2">
+                      <i class="bi bi-person-badge fs-2"></i>
+                    </div>
+                    <h4 class="mb-1">342</h4>
+                    <small class="text-muted">Active Providers</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-info mb-2">
+                      <i class="bi bi-house-door fs-2"></i>
+                    </div>
+                    <h4 class="mb-1">956</h4>
+                    <small class="text-muted">Active Listings</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-warning mb-2">
+                      <i class="bi bi-currency-dollar fs-2"></i>
+                    </div>
+                    <h4 class="mb-1">৳45,230</h4>
+                    <small class="text-muted">Total Revenue</small>
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="col-md-4">
-              <div class="card p-3 text-center">
-                <div class="text-secondary" style="font-size: 2rem">
-                  <i class="bi bi-person-badge"></i>
+
+            <!-- Users Tab -->
+            <div class="tab-pane fade" id="v-pills-users" role="tabpanel">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                  <h3>User Management</h3>
+                  <p class="text-muted mb-0">Manage registered users and providers</p>
                 </div>
-                <div class="fw-bold">Total Providers</div>
-                <div class="fs-4">35</div>
+              </div>
+              
+              <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-0">
+                  <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                      <thead class="table-light">
+                        <tr>
+                          <th class="border-0 p-3">User</th>
+                          <th class="border-0 p-3">Type</th>
+                          <th class="border-0 p-3">Join Date</th>
+                          <th class="border-0 p-3">Status</th>
+                          <th class="border-0 p-3">Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td class="p-3">
+                            <div class="d-flex align-items-center">
+                              <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=40&h=40&fit=crop&auto=format" class="rounded-circle me-3" width="40" height="40" alt="User">
+                              <div>
+                                <div class="fw-medium">Rahman Ahmed</div>
+                                <small class="text-muted">rahman@email.com</small>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="p-3">
+                            <span class="badge bg-primary">Traveler</span>
+                          </td>
+                          <td class="p-3">
+                            <small>Nov 15, 2023</small>
+                          </td>
+                          <td class="p-3">
+                            <span class="badge bg-success">Active</span>
+                          </td>
+                          <td class="p-3">
+                            <div class="btn-group btn-group-sm">
+                              <button class="btn btn-outline-primary">View</button>
+                              <button class="btn btn-outline-danger">Suspend</button>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="p-3">
+                            <div class="d-flex align-items-center">
+                              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b566?w=40&h=40&fit=crop&auto=format" class="rounded-circle me-3" width="40" height="40" alt="User">
+                              <div>
+                                <div class="fw-medium">Fatima Khan</div>
+                                <small class="text-muted">fatima@email.com</small>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="p-3">
+                            <span class="badge bg-success">Provider</span>
+                          </td>
+                          <td class="p-3">
+                            <small>Oct 28, 2023</small>
+                          </td>
+                          <td class="p-3">
+                            <span class="badge bg-success">Active</span>
+                          </td>
+                          <td class="p-3">
+                            <div class="btn-group btn-group-sm">
+                              <button class="btn btn-outline-primary">View</button>
+                              <button class="btn btn-outline-danger">Suspend</button>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
               </div>
             </div>
-            <div class="col-md-4">
-              <div class="card p-3 text-center">
-                <div class="text-warning" style="font-size: 2rem">
+
+            <!-- Listings Tab -->
+            <div class="tab-pane fade" id="v-pills-listings" role="tabpanel">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                  <h3>Listing Management</h3>
+                  <p class="text-muted mb-0">Review and manage platform listings</p>
+                </div>
+              </div>
+              
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm rounded-3">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=200&fit=crop&auto=format" class="card-img-top rounded-top-3" style="height: 200px; object-fit: cover;" alt="Luxury Yacht">
+                    <div class="card-body">
+                      <h5 class="card-title">Luxury Sailing Yacht</h5>
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-primary fw-bold">৳250/day</span>
+                        <span class="badge bg-success">Approved</span>
+                      </div>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">By: John Provider</small>
+                        <div class="btn-group btn-group-sm">
+                          <button class="btn btn-outline-primary">View</button>
+                          <button class="btn btn-outline-warning">Edit</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm rounded-3">
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=200&fit=crop&auto=format" class="card-img-top rounded-top-3" style="height: 200px; object-fit: cover;" alt="Mountain Lodge">
+                    <div class="card-body">
+                      <h5 class="card-title">Mountain Lodge</h5>
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-primary fw-bold">৳120/night</span>
+                        <span class="badge bg-warning">Pending Review</span>
+                      </div>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <small class="text-muted">By: Jane Provider</small>
+                        <div class="btn-group btn-group-sm">
+                          <button class="btn btn-outline-success">Approve</button>
+                          <button class="btn btn-outline-danger">Reject</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Analytics Tab -->
+            <div class="tab-pane fade" id="v-pills-analytics" role="tabpanel">
+              <div class="mb-4">
+                <h3>Platform Analytics</h3>
+                <p class="text-muted mb-0">Comprehensive platform performance metrics</p>
+              </div>
+              
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-success mb-2">
+                      <i class="bi bi-graph-up fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">৳45,230</h4>
+                    <small class="text-muted">Monthly Revenue</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-primary mb-2">
+                      <i class="bi bi-calendar-check fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">2,847</h4>
+                    <small class="text-muted">Total Bookings</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-info mb-2">
+                      <i class="bi bi-percent fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">94.5%</h4>
+                    <small class="text-muted">Platform Uptime</small>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="card border-0 shadow-sm rounded-3 mt-4">
+                <div class="card-body">
+                  <h5 class="mb-3">Recent Platform Activity</h5>
+                  <div class="list-group list-group-flush">
+                    <div class="list-group-item border-0 px-0 py-3">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                          <div class="fw-medium">New user registration</div>
+                          <small class="text-muted">Rahman Ahmed joined as traveler</small>
+                        </div>
+                        <small class="text-muted">2 min ago</small>
+                      </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0 py-3">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                          <div class="fw-medium">New listing submitted</div>
+                          <small class="text-muted">Mountain Lodge awaiting review</small>
+                        </div>
+                        <small class="text-muted">15 min ago</small>
+                      </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0 py-3">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                          <div class="fw-medium">Booking confirmed</div>
+                          <small class="text-muted">Luxury Yacht - ৳750 revenue</small>
+                        </div>
+                        <small class="text-muted">1 hour ago</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </main>
+                  <small class="text-success"
+                    ><i class="bi bi-arrow-up"></i> +8% this month</small
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                <div
+                  class="feature-icon bg-info bg-gradient text-white mx-auto mb-3"
+                  style="width: 60px; height: 60px"
+                >
+                  <i class="bi bi-house-door"></i>
+                </div>
+                <h4 class="mb-1">956</h4>
+                <small class="text-muted">Active Listings</small>
+                <div class="mt-2">
+                  <small class="text-success"
+                    ><i class="bi bi-arrow-up"></i> +15% this month</small
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                <div
+                  class="feature-icon bg-warning bg-gradient text-white mx-auto mb-3"
+                  style="width: 60px; height: 60px"
+                >
                   <i class="bi bi-calendar-check"></i>
                 </div>
-                <div class="fw-bold">Active Bookings</div>
-                <div class="fs-4">18</div>
+                <h4 class="mb-1">89</h4>
+                <small class="text-muted">Pending Reviews</small>
+                <div class="mt-2">
+                  <small class="text-warning"
+                    ><i class="bi bi-clock"></i> Needs attention</small
+                  >
+                </div>
               </div>
             </div>
           </div>
-          <!-- Manage Users Table -->
-          <div class="card p-3 mb-4">
-            <h5>Manage Users</h5>
-            <table class="table table-sm">
-              <thead>
-                <tr>
-                  <th>Name</th>
-                  <th>Email</th>
-                  <th>Role</th>
-                  <th>Status</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Jane Smith</td>
-                  <td>jane@email.com</td>
-                  <td>Traveler</td>
-                  <td><span class="badge bg-success">Active</span></td>
-                  <td>
-                    <button class="btn btn-warning btn-sm">Block</button>
-                    <button class="btn btn-danger btn-sm">Remove</button>
-                  </td>
-                </tr>
-                <tr>
-                  <td>John Doe</td>
-                  <td>john@email.com</td>
-                  <td>Provider</td>
-                  <td><span class="badge bg-success">Active</span></td>
-                  <td>
-                    <button class="btn btn-warning btn-sm">Block</button>
-                    <button class="btn btn-danger btn-sm">Remove</button>
-                  </td>
-                </tr>
-                <!-- Add more rows as needed -->
-              </tbody>
-            </table>
+
+          <div class="row g-4">
+            <!-- Recent Users -->
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div
+                  class="card-header bg-transparent border-0 p-4 pb-0 d-flex justify-content-between align-items-center"
+                >
+                  <h5 class="mb-0">Recent Users</h5>
+                  <button class="btn btn-outline-primary btn-sm">
+                    View All
+                  </button>
+                </div>
+                <div class="card-body p-4">
+                  <!-- User 1 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&auto=format"
+                      class="rounded-circle me-3"
+                      width="50"
+                      height="50"
+                      alt="Sarah Wilson"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Sarah Wilson</h6>
+                      <small class="text-muted">sarah.wilson@email.com</small>
+                      <div class="small">
+                        <span class="badge bg-primary me-1">Traveler</span>
+                        <span class="text-success">Active</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button
+                        class="btn btn-outline-secondary btn-sm dropdown-toggle"
+                        data-bs-toggle="dropdown"
+                      >
+                        Actions
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li>
+                          <a class="dropdown-item" href="#">View Profile</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="#">Send Message</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item text-warning" href="#"
+                            >Suspend</a
+                          >
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <!-- User 2 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&auto=format"
+                      class="rounded-circle me-3"
+                      width="50"
+                      height="50"
+                      alt="Mike Rodriguez"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Mike Rodriguez</h6>
+                      <small class="text-muted">mike.rodriguez@email.com</small>
+                      <div class="small">
+                        <span class="badge bg-success me-1">Provider</span>
+                        <span class="text-success">Active</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button
+                        class="btn btn-outline-secondary btn-sm dropdown-toggle"
+                        data-bs-toggle="dropdown"
+                      >
+                        Actions
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li>
+                          <a class="dropdown-item" href="#">View Profile</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="#">View Listings</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item text-warning" href="#"
+                            >Suspend</a
+                          >
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <!-- User 3 -->
+                  <div class="d-flex align-items-center p-3 border rounded-4">
+                    <img
+                      src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&auto=format"
+                      class="rounded-circle me-3"
+                      width="50"
+                      height="50"
+                      alt="Emma Thompson"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Emma Thompson</h6>
+                      <small class="text-muted">emma.thompson@email.com</small>
+                      <div class="small">
+                        <span class="badge bg-primary me-1">Traveler</span>
+                        <span class="text-success">Active</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button
+                        class="btn btn-outline-secondary btn-sm dropdown-toggle"
+                        data-bs-toggle="dropdown"
+                      >
+                        Actions
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li>
+                          <a class="dropdown-item" href="#">View Profile</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="#">Send Message</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item text-warning" href="#"
+                            >Suspend</a
+                          >
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pending Listings -->
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div
+                  class="card-header bg-transparent border-0 p-4 pb-0 d-flex justify-content-between align-items-center"
+                >
+                  <h5 class="mb-0">Pending Listings</h5>
+                  <button class="btn btn-outline-primary btn-sm">
+                    View All
+                  </button>
+                </div>
+                <div class="card-body p-4">
+                  <!-- Listing 1 -->
+                  <div
+                    class="d-flex align-items-start p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=60&h=60&fit=crop&auto=format"
+                      class="rounded-3 me-3"
+                      style="width: 60px; height: 60px; object-fit: cover"
+                      alt="Mountain Lodge"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Luxury Mountain Lodge</h6>
+                      <small class="text-muted">by David Kim</small>
+                      <div class="small mt-1">
+                        <span class="badge bg-warning text-dark"
+                          >Pending Review</span
+                        >
+                        <span class="text-muted ms-2">2 days ago</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="btn btn-success btn-sm me-1">
+                        Approve
+                      </button>
+                      <button class="btn btn-outline-danger btn-sm">
+                        Reject
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Listing 2 -->
+                  <div
+                    class="d-flex align-items-start p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1520637736862-4d197d17c69a?w=60&h=60&fit=crop&auto=format"
+                      class="rounded-3 me-3"
+                      style="width: 60px; height: 60px; object-fit: cover"
+                      alt="Fishing Boat"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Traditional Fishing Experience</h6>
+                      <small class="text-muted">by Carlos Martinez</small>
+                      <div class="small mt-1">
+                        <span class="badge bg-warning text-dark"
+                          >Pending Review</span
+                        >
+                        <span class="text-muted ms-2">1 week ago</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="btn btn-success btn-sm me-1">
+                        Approve
+                      </button>
+                      <button class="btn btn-outline-danger btn-sm">
+                        Reject
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Listing 3 -->
+                  <div class="d-flex align-items-start p-3 border rounded-4">
+                    <img
+                      src="https://images.unsplash.com/photo-1582880116301-a14b0e3ccf8b?w=60&h=60&fit=crop&auto=format"
+                      class="rounded-3 me-3"
+                      style="width: 60px; height: 60px; object-fit: cover"
+                      alt="Beach House"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Oceanfront Beach House</h6>
+                      <small class="text-muted">by Lisa Anderson</small>
+                      <div class="small mt-1">
+                        <span class="badge bg-warning text-dark"
+                          >Pending Review</span
+                        >
+                        <span class="text-muted ms-2">3 days ago</span>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="btn btn-success btn-sm me-1">
+                        Approve
+                      </button>
+                      <button class="btn btn-outline-danger btn-sm">
+                        Reject
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <!-- Manage Listings Table -->
-          <div class="card p-3">
-            <h5>Manage Listings</h5>
-            <table class="table table-sm">
-              <thead>
-                <tr>
-                  <th>Title</th>
-                  <th>Provider</th>
-                  <th>Type</th>
-                  <th>Status</th>
-                  <th>Action</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Sunny Lake Boat</td>
-                  <td>John Doe</td>
-                  <td>Boat</td>
-                  <td><span class="badge bg-success">Active</span></td>
-                  <td>
-                    <button class="btn btn-warning btn-sm">Block</button>
-                    <button class="btn btn-danger btn-sm">Remove</button>
-                  </td>
-                </tr>
-                <tr>
-                  <td>Cozy Riverside Room</td>
-                  <td>Jane Smith</td>
-                  <td>Room</td>
-                  <td><span class="badge bg-success">Active</span></td>
-                  <td>
-                    <button class="btn btn-warning btn-sm">Block</button>
-                    <button class="btn btn-danger btn-sm">Remove</button>
-                  </td>
-                </tr>
-                <!-- Add more rows as needed -->
-              </tbody>
-            </table>
+
+          <!-- Platform Analytics -->
+          <div class="row mt-5">
+            <div class="col-12">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">Platform Analytics</h5>
+                </div>
+                <div class="card-body p-4">
+                  <div class="row g-4">
+                    <div class="col-md-6">
+                      <div class="border rounded-4 p-4 text-center">
+                        <div
+                          class="feature-icon bg-primary bg-gradient text-white mx-auto mb-3"
+                          style="width: 50px; height: 50px"
+                        >
+                          <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h6 class="mb-2">Revenue Growth</h6>
+                        <div class="h4 text-success mb-2">+24%</div>
+                        <small class="text-muted">vs. last month</small>
+                        <div class="progress mt-3">
+                          <div
+                            class="progress-bar bg-success"
+                            style="width: 75%"
+                          ></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="border rounded-4 p-4 text-center">
+                        <div
+                          class="feature-icon bg-info bg-gradient text-white mx-auto mb-3"
+                          style="width: 50px; height: 50px"
+                        >
+                          <i class="bi bi-people"></i>
+                        </div>
+                        <h6 class="mb-2">User Engagement</h6>
+                        <div class="h4 text-info mb-2">87%</div>
+                        <small class="text-muted">active users</small>
+                        <div class="progress mt-3">
+                          <div
+                            class="progress-bar bg-info"
+                            style="width: 87%"
+                          ></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Recent Activity Feed -->
+                  <div class="mt-4">
+                    <h6 class="mb-3">Recent Platform Activity</h6>
+                    <div class="border rounded-4 p-3">
+                      <div class="d-flex align-items-start mb-3">
+                        <div
+                          class="feature-icon bg-success bg-gradient text-white me-3"
+                          style="width: 32px; height: 32px; font-size: 14px"
+                        >
+                          <i class="bi bi-check-circle"></i>
+                        </div>
+                        <div>
+                          <strong>New listing approved:</strong> "Luxury Yacht
+                          Charter" by Mike Johnson
+                          <div class="small text-muted">2 minutes ago</div>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-start mb-3">
+                        <div
+                          class="feature-icon bg-primary bg-gradient text-white me-3"
+                          style="width: 32px; height: 32px; font-size: 14px"
+                        >
+                          <i class="bi bi-person-plus"></i>
+                        </div>
+                        <div>
+                          <strong>New user registered:</strong> Amanda Davis
+                          joined as a Traveler
+                          <div class="small text-muted">15 minutes ago</div>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-start">
+                        <div
+                          class="feature-icon bg-warning bg-gradient text-white me-3"
+                          style="width: 32px; height: 32px; font-size: 14px"
+                        >
+                          <i class="bi bi-exclamation-triangle"></i>
+                        </div>
+                        <div>
+                          <strong>Listing flagged for review:</strong> "City
+                          Center Apartment" requires attention
+                          <div class="small text-muted">1 hour ago</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </main>
       </div>

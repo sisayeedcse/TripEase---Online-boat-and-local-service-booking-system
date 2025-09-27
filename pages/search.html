@@ -37,9 +37,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link" href="../index.html">
-                <i class="bi bi-house-door me-1"></i>Home
-              </a>
+              <a class="nav-link" href="../index.html"> Home </a>
             </li>
             <li class="nav-item dropdown">
               <a
@@ -48,36 +46,30 @@
                 role="button"
                 data-bs-toggle="dropdown"
               >
-                <i class="bi bi-search me-1"></i>Services
+                Services
               </a>
               <ul class="dropdown-menu">
                 <li>
-                  <a class="dropdown-item" href="search.html">
-                    <i class="bi bi-compass me-2"></i>Explore All
-                  </a>
+                  <a class="dropdown-item" href="search.html"> Explore All </a>
                 </li>
                 <li><hr class="dropdown-divider" /></li>
                 <li>
                   <a class="dropdown-item" href="search.html?type=boat">
-                    <i class="bi bi-water me-2"></i>Boats & Watercraft
+                    Boats & Watercraft
                   </a>
                 </li>
                 <li>
                   <a class="dropdown-item" href="search.html?type=room">
-                    <i class="bi bi-building me-2"></i>Rooms & Stays
+                    Rooms & Stays
                   </a>
                 </li>
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="about.html">
-                <i class="bi bi-info-circle me-1"></i>About
-              </a>
+              <a class="nav-link" href="about.html"> About </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="contact.html">
-                <i class="bi bi-envelope me-1"></i>Contact
-              </a>
+              <a class="nav-link" href="contact.html"> Contact </a>
             </li>
           </ul>
           <ul class="navbar-nav mb-2 mb-lg-0">
@@ -142,7 +134,7 @@
           <input
             type="text"
             class="form-control"
-            placeholder="Destination"
+            placeholder="Cox's Bazar, Sylhet, Dhaka..."
             required
           />
         </div>
@@ -152,8 +144,9 @@
         <div class="col-md-3 mb-2 mb-md-0">
           <select class="form-select" required>
             <option value="">Service Type</option>
-            <option>Boat</option>
-            <option>Room</option>
+            <option>River Cruise</option>
+            <option>Hotel & Resort</option>
+            <option>Guesthouse</option>
           </select>
         </div>
         <div class="col-md-2">
@@ -166,19 +159,19 @@
           <div class="sidebar">
             <h6 class="mb-3">Filters</h6>
             <div class="mb-3">
-              <label class="form-label">Price Range</label>
+              <label class="form-label">Price Range (BDT)</label>
               <input
                 type="range"
                 class="form-range"
-                min="10"
-                max="100"
-                step="1"
+                min="500"
+                max="10000"
+                step="100"
               />
               <div
                 class="d-flex justify-content-between"
                 style="font-size: 13px"
               >
-                <span>$10</span><span>$100+</span>
+                <span>৳500</span><span>৳10,000+</span>
               </div>
             </div>
             <div class="mb-3">
@@ -205,15 +198,20 @@
             <div class="col-md-6 col-lg-4">
               <div class="card shadow-hover h-100">
                 <img
-                  src="../assets/img/boat1.jpg"
+                  src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=250&fit=crop&auto=format"
                   class="card-img-top"
-                  alt="Boat 1"
+                  alt="Luxury Sailing Yacht"
+                  style="height: 200px; object-fit: cover"
                 />
                 <div class="card-body">
-                  <h5 class="card-title">Sunny Lake Boat</h5>
-                  <p class="card-text">From $40/night</p>
+                  <h5 class="card-title">Luxury Sailing Yacht</h5>
+                  <p class="card-text text-muted">
+                    Perfect for romantic getaways
+                  </p>
+                  <p class="card-text fw-bold text-primary">From $89/day</p>
                   <div class="rating mb-2">
-                    <i class="bi bi-star-fill"></i> 4.7
+                    <i class="bi bi-star-fill text-warning"></i> 4.9 (127
+                    reviews)
                   </div>
                   <a href="service-details.html" class="btn btn-primary w-100"
                     >Book Now</a
@@ -224,15 +222,20 @@
             <div class="col-md-6 col-lg-4">
               <div class="card shadow-hover h-100">
                 <img
-                  src="../assets/img/room1.jpg"
+                  src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&h=250&fit=crop&auto=format"
                   class="card-img-top"
-                  alt="Room 1"
+                  alt="Cozy Mountain Cabin"
+                  style="height: 200px; object-fit: cover"
                 />
                 <div class="card-body">
-                  <h5 class="card-title">Cozy Riverside Room</h5>
-                  <p class="card-text">From $28/night</p>
+                  <h5 class="card-title">Cozy Mountain Cabin</h5>
+                  <p class="card-text text-muted">
+                    Escape to nature's paradise
+                  </p>
+                  <p class="card-text fw-bold text-primary">From $65/night</p>
                   <div class="rating mb-2">
-                    <i class="bi bi-star-fill"></i> 4.5
+                    <i class="bi bi-star-fill text-warning"></i> 4.7 (89
+                    reviews)
                   </div>
                   <a href="service-details.html" class="btn btn-primary w-100"
                     >Book Now</a
@@ -243,15 +246,20 @@
             <div class="col-md-6 col-lg-4">
               <div class="card shadow-hover h-100">
                 <img
-                  src="../assets/img/boat2.jpg"
+                  src="https://images.unsplash.com/photo-1581464647204-8bb69e7ac0f5?w=400&h=250&fit=crop&auto=format"
                   class="card-img-top"
-                  alt="Boat 2"
+                  alt="Adventure Speedboat"
+                  style="height: 200px; object-fit: cover"
                 />
                 <div class="card-body">
-                  <h5 class="card-title">Adventure Kayak</h5>
-                  <p class="card-text">From $35/night</p>
+                  <h5 class="card-title">Adventure Speedboat</h5>
+                  <p class="card-text text-muted">
+                    High-speed water adventures
+                  </p>
+                  <p class="card-text fw-bold text-primary">From $75/day</p>
                   <div class="rating mb-2">
-                    <i class="bi bi-star-fill"></i> 4.8
+                    <i class="bi bi-star-fill text-warning"></i> 4.8 (156
+                    reviews)
                   </div>
                   <a href="service-details.html" class="btn btn-primary w-100"
                     >Book Now</a
@@ -259,7 +267,76 @@
                 </div>
               </div>
             </div>
-            <!-- Add more cards as needed -->
+            <div class="col-md-6 col-lg-4">
+              <div class="card shadow-hover h-100">
+                <img
+                  src="https://images.unsplash.com/photo-1582880116301-a14b0e3ccf8b?w=400&h=250&fit=crop&auto=format"
+                  class="card-img-top"
+                  alt="Beachfront Villa"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Beachfront Villa</h5>
+                  <p class="card-text text-muted">
+                    Ocean views and luxury amenities
+                  </p>
+                  <p class="card-text fw-bold text-primary">From $120/night</p>
+                  <div class="rating mb-2">
+                    <i class="bi bi-star-fill text-warning"></i> 4.9 (203
+                    reviews)
+                  </div>
+                  <a href="service-details.html" class="btn btn-primary w-100"
+                    >Book Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card shadow-hover h-100">
+                <img
+                  src="https://images.unsplash.com/photo-1520637836862-4d197d17c69a?w=400&h=250&fit=crop&auto=format"
+                  class="card-img-top"
+                  alt="Traditional Fishing Boat"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Traditional Fishing Boat</h5>
+                  <p class="card-text text-muted">Authentic local experience</p>
+                  <p class="card-text fw-bold text-primary">From $45/day</p>
+                  <div class="rating mb-2">
+                    <i class="bi bi-star-fill text-warning"></i> 4.6 (94
+                    reviews)
+                  </div>
+                  <a href="service-details.html" class="btn btn-primary w-100"
+                    >Book Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card shadow-hover h-100">
+                <img
+                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=250&fit=crop&auto=format"
+                  class="card-img-top"
+                  alt="Boutique Hotel Room"
+                  style="height: 200px; object-fit: cover"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Boutique Hotel Suite</h5>
+                  <p class="card-text text-muted">
+                    Modern comfort meets elegance
+                  </p>
+                  <p class="card-text fw-bold text-primary">From $95/night</p>
+                  <div class="rating mb-2">
+                    <i class="bi bi-star-fill text-warning"></i> 4.8 (167
+                    reviews)
+                  </div>
+                  <a href="service-details.html" class="btn btn-primary w-100"
+                    >Book Now</a
+                  >
+                </div>
+              </div>
+            </div>
           </div>
         </main>
       </div>

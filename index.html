@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TripEase – Your Gateway to Local Adventures</title>
+    <title>TripEase – Discover Beautiful Bangladesh</title>
     <meta
       name="description"
-      content="Discover and book unique local boats and accommodations. Experience authentic travel with verified local providers."
+      content="Explore Bangladesh's natural beauty - from Cox's Bazar beaches to Sundarbans mangroves. Book authentic river cruises and local accommodations."
     />
     <link
       rel="stylesheet"
@@ -24,7 +24,7 @@
     <nav class="navbar navbar-expand-lg navbar-light sticky-top">
       <div class="container">
         <a class="navbar-brand" href="index.html">
-          <i class="bi bi-compass me-2"></i>TripEase
+          <i class="bi bi-water me-2"></i>TripEase
         </a>
         <button
           class="navbar-toggler"
@@ -37,9 +37,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav me-auto">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">
-                <i class="bi bi-house-door me-1"></i>Home
-              </a>
+              <a class="nav-link active" href="index.html"> Home </a>
             </li>
             <li class="nav-item dropdown">
               <a
@@ -47,7 +45,7 @@
                 href="#"
                 data-bs-toggle="dropdown"
               >
-                <i class="bi bi-search me-1"></i>Explore
+                Explore
               </a>
               <ul class="dropdown-menu">
                 <li>
@@ -68,14 +66,10 @@
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pages/about.html">
-                <i class="bi bi-info-circle me-1"></i>About
-              </a>
+              <a class="nav-link" href="pages/about.html"> About </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="pages/contact.html">
-                <i class="bi bi-envelope me-1"></i>Contact
-              </a>
+              <a class="nav-link" href="pages/contact.html"> Contact </a>
             </li>
           </ul>
           <ul class="navbar-nav">
@@ -87,75 +81,72 @@
       </div>
     </nav>
 
-    <!-- Enhanced Hero Section -->
+    <!-- Clean Hero Section -->
     <section class="hero-section">
-      <div class="container hero-content">
-        <div class="row align-items-center">
-          <div class="col-lg-6 mb-5 mb-lg-0 animate-fade-in">
-            <h1 class="display-3 fw-bold text-white mb-4">
-              Discover Your Next
-              <span class="text-warning">Local Adventure</span>
-            </h1>
-            <p class="lead text-white-50 mb-4">
-              Connect with authentic local experiences. Book unique boats, cozy
-              accommodations, and create memories that last a lifetime with
-              trusted local providers.
-            </p>
-            <div class="d-flex flex-wrap gap-3 mb-5">
-              <div class="d-flex align-items-center text-white">
-                <i class="bi bi-check-circle-fill text-warning me-2"></i>
-                <span>Verified Providers</span>
-              </div>
-              <div class="d-flex align-items-center text-white">
-                <i class="bi bi-check-circle-fill text-warning me-2"></i>
-                <span>Instant Booking</span>
-              </div>
-              <div class="d-flex align-items-center text-white">
-                <i class="bi bi-check-circle-fill text-warning me-2"></i>
-                <span>24/7 Support</span>
+      <div class="container">
+        <div class="row align-items-center justify-content-center">
+          <div class="col-lg-10 text-center">
+            <div class="hero-content">
+              <h1>Discover Beautiful Bangladesh</h1>
+              <p>
+                Experience authentic adventures from Cox's Bazar beaches to
+                Sundarbans mangroves with trusted local guides.
+              </p>
+              <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="pages/search.html" class="btn btn-primary">
+                  <i class="bi bi-compass me-2"></i>Start Exploring
+                </a>
+                <a href="pages/about.html" class="btn btn-secondary">
+                  <i class="bi bi-info-circle me-2"></i>Learn More
+                </a>
               </div>
             </div>
           </div>
-          <div class="col-lg-6 animate-slide-up">
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple Search Section -->
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
             <div class="search-form">
-              <h4 class="text-center mb-4 text-primary">
-                Find Your Perfect Experience
-              </h4>
+              <h3 class="text-center mb-4">Plan Your Journey</h3>
               <form class="row g-3">
                 <div class="col-md-6">
-                  <label class="form-label text-muted">Where to?</label>
+                  <label class="form-label">Destination</label>
                   <input
                     type="text"
                     class="form-control"
-                    placeholder="Enter destination"
-                    required
+                    placeholder="Where would you like to go?"
                   />
                 </div>
-                <div class="col-md-6">
-                  <label class="form-label text-muted">When?</label>
-                  <input type="date" class="form-control" required />
+                <div class="col-md-3">
+                  <label class="form-label">Check-in Date</label>
+                  <input type="date" class="form-control" />
                 </div>
-                <div class="col-md-6">
-                  <label class="form-label text-muted">Experience Type</label>
-                  <select class="form-select" required>
-                    <option value="">Choose experience</option>
-                    <option value="boat">🚤 Boats & Watercraft</option>
-                    <option value="room">🏠 Rooms & Stays</option>
-                    <option value="both">✨ Show me everything</option>
-                  </select>
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label text-muted">Guests</label>
+                <div class="col-md-3">
+                  <label class="form-label">Travelers</label>
                   <select class="form-select">
-                    <option>1 Guest</option>
-                    <option>2 Guests</option>
-                    <option>3-5 Guests</option>
-                    <option>6+ Guests</option>
+                    <option>1 Person</option>
+                    <option>2 People</option>
+                    <option>3-5 People</option>
+                    <option>Family (6+)</option>
                   </select>
                 </div>
                 <div class="col-12">
-                  <button type="submit" class="btn btn-primary w-100 py-3">
-                    <i class="bi bi-search me-2"></i>Discover Experiences
+                  <label class="form-label">Experience Type</label>
+                  <select class="form-select">
+                    <option value="">Choose your adventure</option>
+                    <option value="boat">River Cruises & Boats</option>
+                    <option value="room">Hotels & Guesthouses</option>
+                    <option value="both">All Experiences</option>
+                  </select>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn btn-primary btn-lg px-5">
+                    <i class="bi bi-search me-2"></i>Search Experiences
                   </button>
                 </div>
               </form>
@@ -165,149 +156,165 @@
       </div>
     </section>
 
-    <!-- Featured Experiences -->
+    <!-- Clean Features Section -->
     <section class="py-5">
       <div class="container">
-        <h2 class="section-title">Featured Experiences</h2>
-        <div class="row g-4">
-          <div class="col-lg-4 col-md-6 animate-fade-in">
-            <div class="card">
-              <img
-                src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                class="card-img-top"
-                alt="Luxury Lake Boat"
-              />
-              <div class="card-body">
-                <div
-                  class="d-flex justify-content-between align-items-start mb-2"
-                >
-                  <h5 class="card-title">Sunset Lake Cruise</h5>
-                  <div class="rating"><i class="bi bi-star-fill"></i> 4.9</div>
-                </div>
-                <p class="card-text text-muted">
-                  Romantic sunset cruise with complimentary refreshments
-                </p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <div class="text-primary fw-bold">
-                    From $65<small class="text-muted">/night</small>
-                  </div>
-                  <a href="pages/service-details.html" class="btn btn-primary"
-                    >Book Now</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 animate-fade-in">
-            <div class="card">
-              <img
-                src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                class="card-img-top"
-                alt="Cozy Lakeside Room"
-              />
-              <div class="card-body">
-                <div
-                  class="d-flex justify-content-between align-items-start mb-2"
-                >
-                  <h5 class="card-title">Lakeside Retreat</h5>
-                  <div class="rating"><i class="bi bi-star-fill"></i> 4.8</div>
-                </div>
-                <p class="card-text text-muted">
-                  Peaceful waterfront accommodation with stunning views
-                </p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <div class="text-primary fw-bold">
-                    From $85<small class="text-muted">/night</small>
-                  </div>
-                  <a href="pages/service-details.html" class="btn btn-primary"
-                    >Book Now</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 animate-fade-in">
-            <div class="card">
-              <img
-                src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                class="card-img-top"
-                alt="Adventure Kayak"
-              />
-              <div class="card-body">
-                <div
-                  class="d-flex justify-content-between align-items-start mb-2"
-                >
-                  <h5 class="card-title">Adventure Kayaking</h5>
-                  <div class="rating"><i class="bi bi-star-fill"></i> 4.7</div>
-                </div>
-                <p class="card-text text-muted">
-                  Guided kayak tours through pristine waterways
-                </p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <div class="text-primary fw-bold">
-                    From $45<small class="text-muted">/hour</small>
-                  </div>
-                  <a href="pages/service-details.html" class="btn btn-primary"
-                    >Book Now</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="text-center mb-5">
+          <h2 class="section-title">Why Choose TripEase</h2>
+          <p class="lead text-muted">
+            Experience Bangladesh with confidence and comfort
+          </p>
         </div>
-      </div>
-    </section>
-
-    <!-- Why Choose TripEase -->
-    <section class="py-5 bg-light">
-      <div class="container">
-        <h2 class="section-title">Why Choose TripEase?</h2>
         <div class="row g-4">
-          <div class="col-lg-4 col-md-6 text-center animate-fade-in">
+          <div class="col-lg-4 text-center">
             <div class="feature-icon">
               <i class="bi bi-shield-check"></i>
             </div>
-            <h4 class="mb-3">Verified & Trusted</h4>
+            <h4>Verified Experiences</h4>
             <p class="text-muted">
-              All our providers are thoroughly verified and reviewed by our
-              community for your safety and peace of mind.
+              All our partners are thoroughly vetted to ensure quality and
+              safety for every traveler.
             </p>
           </div>
-          <div class="col-lg-4 col-md-6 text-center animate-fade-in">
+          <div class="col-lg-4 text-center">
             <div class="feature-icon">
-              <i class="bi bi-lightning-charge"></i>
+              <i class="bi bi-people"></i>
             </div>
-            <h4 class="mb-3">Instant Booking</h4>
+            <h4>Local Experts</h4>
             <p class="text-muted">
-              Book your perfect experience in seconds with our streamlined
-              booking process and instant confirmation.
+              Connect with knowledgeable local guides who know the hidden gems
+              and authentic experiences.
             </p>
           </div>
-          <div class="col-lg-4 col-md-6 text-center animate-fade-in">
+          <div class="col-lg-4 text-center">
             <div class="feature-icon">
               <i class="bi bi-headset"></i>
             </div>
-            <h4 class="mb-3">24/7 Support</h4>
+            <h4>24/7 Support</h4>
             <p class="text-muted">
-              Our dedicated support team is available around the clock to assist
-              you with any questions or concerns.
+              Our customer support team is available around the clock to assist
+              you during your journey.
             </p>
           </div>
         </div>
       </div>
     </section>
 
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Popular Destinations</h2>
+          <p class="lead text-muted">
+            Discover the most beautiful places in Bangladesh
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=250&fit=crop&auto=format"
+                class="card-img-top"
+                alt="Sundarbans"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Sundarbans</h5>
+                <p class="text-muted">
+                  World's largest mangrove forest and home to the Royal Bengal
+                  Tiger.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price">From ৳3,500</span>
+                  <a
+                    href="pages/search.html?location=sundarbans"
+                    class="btn btn-primary"
+                    >Explore</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=250&fit=crop&auto=format"
+                class="card-img-top"
+                alt="Cox's Bazar"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Cox's Bazar</h5>
+                <p class="text-muted">
+                  World's longest natural sea beach with stunning sunsets and
+                  fresh seafood.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price">From ৳2,800</span>
+                  <a
+                    href="pages/search.html?location=coxsbazar"
+                    class="btn btn-primary"
+                    >Visit</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1597843512320-270800763ce9?w=400&h=250&fit=crop&auto=format"
+                class="card-img-top"
+                alt="Sylhet Tea Gardens"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Sylhet Tea Gardens</h5>
+                <p class="text-muted">
+                  Rolling hills of green tea estates with breathtaking valley
+                  views.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="price">From ৳2,200</span>
+                  <a
+                    href="pages/search.html?location=sylhet"
+                    class="btn btn-primary"
+                    >Discover</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple Call to Action -->
+    <section class="py-5 bg-white">
+      <div class="container text-center">
+        <h2 class="section-title">Ready to Explore Bangladesh?</h2>
+        <p class="lead text-muted mb-4">
+          Join thousands of travelers who have discovered the beauty of
+          Bangladesh with TripEase.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="pages/search.html" class="btn btn-primary btn-lg">
+            <i class="bi bi-search me-2"></i>Browse Experiences
+          </a>
+          <a href="pages/login.html" class="btn btn-secondary btn-lg">
+            <i class="bi bi-person-plus me-2"></i>Join TripEase
+          </a>
+        </div>
+      </div>
+    </section>
     <!-- Enhanced Footer -->
     <footer class="footer">
       <div class="container">
         <div class="row g-4">
           <div class="col-lg-3 col-md-6">
-            <h5><i class="bi bi-compass me-2"></i>TripEase</h5>
+            <h5><i class="bi bi-water me-2"></i>TripEase</h5>
             <p class="mb-4">
-              Your gateway to authentic local adventures. Connecting travelers
-              with unique experiences and trusted local providers.
+              Discover the natural beauty of Bangladesh through authentic local
+              experiences. From Sundarbans to Cox's Bazar, we connect you with
+              the best of Bangladesh.
             </p>
             <div class="d-flex gap-2">
               <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
@@ -319,45 +326,61 @@
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
-            <h6>Quick Links</h6>
+            <h6>Popular Destinations</h6>
             <ul class="list-unstyled">
-              <li class="mb-2"><a href="index.html">Home</a></li>
-              <li class="mb-2"><a href="pages/search.html">Explore</a></li>
-              <li class="mb-2"><a href="pages/about.html">About Us</a></li>
-              <li class="mb-2"><a href="pages/contact.html">Contact</a></li>
+              <li class="mb-2">
+                <a href="pages/search.html?location=coxs-bazar"
+                  >Cox's Bazar Beach</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="pages/search.html?location=sundarbans"
+                  >Sundarbans Forest</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="pages/search.html?location=sylhet"
+                  >Sylhet Tea Gardens</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="pages/search.html?location=bandarban"
+                  >Bandarban Hills</a
+                >
+              </li>
             </ul>
           </div>
           <div class="col-lg-3 col-md-6">
             <h6>Services</h6>
             <ul class="list-unstyled">
               <li class="mb-2">
-                <a href="pages/search.html?type=boat">Boat Rentals</a>
+                <a href="pages/search.html?type=boat">River Cruises</a>
               </li>
               <li class="mb-2">
-                <a href="pages/search.html?type=room">Accommodations</a>
+                <a href="pages/search.html?type=room">Hotels & Resorts</a>
               </li>
               <li class="mb-2">
-                <a href="dashboard/provider.html">List Your Service</a>
+                <a href="dashboard/provider.html">List Your Property</a>
               </li>
               <li class="mb-2"><a href="pages/login.html">Become a Host</a></li>
             </ul>
           </div>
           <div class="col-lg-3 col-md-6">
-            <h6>Contact Info</h6>
+            <h6>Contact Us</h6>
             <div class="mb-2">
-              <i class="bi bi-envelope me-2"></i>support@tripease.com
+              <i class="bi bi-envelope me-2"></i>support@tripease.com.bd
             </div>
             <div class="mb-2">
-              <i class="bi bi-phone me-2"></i>+1 (555) 123-4567
+              <i class="bi bi-phone me-2"></i>+880 1700-000000
             </div>
             <div class="mb-3">
-              <i class="bi bi-geo-alt me-2"></i>Available Nationwide
+              <i class="bi bi-geo-alt me-2"></i>Dhaka, Bangladesh
             </div>
-            <div>
-              <small class="text-muted">
+            <div class="mb-3">
+              <small style="color: #fff">
                 <strong>Support Hours:</strong><br />
-                Mon-Fri: 9AM-6PM EST<br />
-                Weekends: 10AM-4PM EST
+                Sat-Thu: 9AM-8PM BST<br />
+                Friday: 2PM-8PM BST
               </small>
             </div>
           </div>
@@ -365,10 +388,11 @@
         <hr class="my-4" />
         <div class="row align-items-center">
           <div class="col-md-6">
-            <small>&copy; 2025 TripEase. All rights reserved.</small>
+            <small>&copy; 2025 TripEase Bangladesh. All rights reserved.</small>
           </div>
           <div class="col-md-6 text-md-end">
             <small>
+              <span class="made-in-bangladesh">Made in Bangladesh</span> |
               <a href="#" class="me-3">Privacy Policy</a>
               <a href="#" class="me-3">Terms of Service</a>
               <a href="#">Help Center</a>

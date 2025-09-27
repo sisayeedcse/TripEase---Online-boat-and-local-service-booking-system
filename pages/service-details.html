@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Service Details – TripEase</title>
+              <img
+                src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=500&fit=crop&auto=format"
+                class="img-fluid w-100"
+                alt="Sundarbans River Safari"
+                style="height: 400px; object-fit: cover;"
+              />itle>Service Details – TripEase</title>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
@@ -38,7 +43,7 @@
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item">
               <a class="nav-link" href="../index.html">
-                <i class="bi bi-house-door me-1"></i>Home
+                Home
               </a>
             </li>
             <li class="nav-item dropdown">
@@ -48,35 +53,35 @@
                 role="button"
                 data-bs-toggle="dropdown"
               >
-                <i class="bi bi-search me-1"></i>Services
+                Services
               </a>
               <ul class="dropdown-menu">
                 <li>
                   <a class="dropdown-item" href="search.html">
-                    <i class="bi bi-compass me-2"></i>Explore All
+                    Explore All
                   </a>
                 </li>
                 <li><hr class="dropdown-divider" /></li>
                 <li>
                   <a class="dropdown-item" href="search.html?type=boat">
-                    <i class="bi bi-water me-2"></i>Boats & Watercraft
+                    Boats & Watercraft
                   </a>
                 </li>
                 <li>
                   <a class="dropdown-item" href="search.html?type=room">
-                    <i class="bi bi-building me-2"></i>Rooms & Stays
+                    Rooms & Stays
                   </a>
                 </li>
               </ul>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="about.html">
-                <i class="bi bi-info-circle me-1"></i>About
+                About
               </a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="contact.html">
-                <i class="bi bi-envelope me-1"></i>Contact
+                Contact
               </a>
             </li>
           </ul>
@@ -132,66 +137,230 @@
       </div>
     </nav>
     <section class="container py-5">
-      <div class="row g-4">
-        <div class="col-lg-6">
-          <div class="bg-white rounded-18 shadow p-3 h-100">
-            <img
-              src="../assets/img/boat1.jpg"
-              class="img-fluid rounded-18 mb-3"
-              alt="Service Image"
-            />
-            <!-- Add more images for gallery if needed -->
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="../index.html" class="text-decoration-none">Home</a>
+          </li>
+          <li class="breadcrumb-item">
+            <a href="search.html" class="text-decoration-none">Search</a>
+          </li>
+          <li class="breadcrumb-item active">Sundarbans River Safari</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5">
+        <!-- Service Content -->
+        <div class="col-lg-8">
+
+          <!-- Description & Features -->
+          <div class="card border-0 shadow-sm rounded-4 mt-4">
+            <div class="card-body p-4">
+              <h3 class="mb-3">About this Experience</h3>
+              <p class="mb-4">
+                Discover the UNESCO World Heritage Sundarbans, home to the
+                majestic Royal Bengal Tiger. Navigate through mysterious
+                mangrove waterways on this unforgettable wildlife safari.
+              </p>
+
+              <div class="mb-4">
+                <h5 class="mb-3">What's Included</h5>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="badge bg-success bg-opacity-10 text-success px-3 py-2">Professional guide</span>
+                  <span class="badge bg-success bg-opacity-10 text-success px-3 py-2">Traditional boat</span>
+                  <span class="badge bg-success bg-opacity-10 text-success px-3 py-2">Bengali lunch</span>
+                  <span class="badge bg-success bg-opacity-10 text-success px-3 py-2">Safety equipment</span>
+                </div>
+              </div>
+
+              <div class="row g-3 text-center">
+                <div class="col-3">
+                  <div class="text-muted small">Duration</div>
+                  <div class="fw-bold">8 hours</div>
+                </div>
+                <div class="col-3">
+                  <div class="text-muted small">Group Size</div>
+                  <div class="fw-bold">Up to 8</div>
+                </div>
+                <div class="col-3">
+                  <div class="text-muted small">Best Time</div>
+                  <div class="fw-bold">Nov-Feb</div>
+                </div>
+                <div class="col-3">
+                  <div class="text-muted small">Location</div>
+                  <div class="fw-bold">Sundarbans</div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="col-lg-6">
-          <div class="bg-white rounded-18 shadow p-4 h-100">
-            <h2 class="mb-2">Sunny Lake Boat</h2>
-            <div class="rating mb-2">
-              <i class="bi bi-star-fill"></i> 4.7 (23 reviews)
+
+        <!-- Booking Sidebar -->
+        <div class="col-lg-4">
+          <div class="sticky-lg-top" style="top: 2rem">
+            <!-- Booking Card -->
+            <div class="card border-0 shadow-lg rounded-4">
+              <div class="card-body p-4">
+                <div
+                  class="d-flex justify-content-between align-items-center mb-3"
+                >
+                  <h3 class="mb-0">Sundarbans Wildlife Safari</h3>
+                  <button class="btn btn-outline-danger btn-sm">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+
+                <div class="d-flex align-items-center mb-3">
+                  <div class="rating me-2">
+                    <i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                    <i class="bi bi-star-fill text-warning"></i>
+                  </div>
+                  <span class="fw-bold">4.9</span>
+                  <span class="text-muted ms-2">(127 reviews)</span>
+                </div>
+
+                <h4 class="text-primary mb-4">
+                  ৳4,500 <small class="text-muted fs-6">per day</small>
+                </h4>
+
+                <!-- Booking Form -->
+                <form>
+                  <div class="row g-3 mb-3">
+                    <div class="col-6">
+                      <label class="form-label small">Start Date</label>
+                      <input type="date" class="form-control" required />
+                    </div>
+                    <div class="col-6">
+                      <label class="form-label small">End Date</label>
+                      <input type="date" class="form-control" required />
+                    </div>
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label small">Guests</label>
+                    <select class="form-select" required>
+                      <option value="">Select guests</option>
+                      <option value="2">2 guests</option>
+                      <option value="4">4 guests</option>
+                      <option value="6">6 guests</option>
+                      <option value="8">8 guests</option>
+                      <option value="12">12 guests</option>
+                    </select>
+                  </div>
+
+                  <!-- Price Summary -->
+                  <div class="text-center mb-3">
+                    <div class="text-muted small">Total for 2 days</div>
+                    <div class="h5 text-primary">৳9,750</div>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="btn btn-primary btn-lg w-100 mb-2"
+                  >
+                    Reserve Now
+                  </button>
+                  <p class="text-center small text-muted mb-0">
+                    You won't be charged yet
+                  </p>
+                </form>
+              </div>
             </div>
-            <p class="mb-2">
-              Provider: <span class="text-secondary">John Doe</span>
-            </p>
-            <p class="mb-2">
-              Availability: <span class="text-success">Available</span>
-            </p>
-            <h4 class="mb-3">$40 <small class="text-muted">/ night</small></h4>
-            <p class="mb-3">
-              Enjoy a relaxing boat ride on the sunny lake. Perfect for families
-              and couples. Includes safety gear and refreshments.
-            </p>
-            <button class="btn btn-primary w-100">Book Now</button>
+
+
           </div>
         </div>
       </div>
+
       <!-- Reviews Section -->
       <div class="row mt-5">
-        <div class="col-lg-8">
-          <h4 class="mb-3">Reviews</h4>
-          <div class="bg-white rounded-18 shadow p-3 mb-3">
-            <div class="d-flex align-items-center mb-2">
-              <div class="rating me-2"><i class="bi bi-star-fill"></i> 5.0</div>
-              <span class="fw-bold">Alice</span>
-              <span class="text-muted ms-2" style="font-size: 13px"
-                >2 days ago</span
-              >
+        <div class="col-12">
+          <div class="card border-0 shadow-lg rounded-4">
+            <div class="card-body p-5">
+              <div class="d-flex align-items-center mb-4">
+                <h3 class="mb-0 me-4">Guest Reviews</h3>
+                <div class="d-flex align-items-center">
+                  <div class="rating me-2">
+                    <i class="bi bi-star-fill text-warning"></i>
+                  </div>
+                  <span class="fw-bold">4.9 out of 5</span>
+                  <span class="text-muted ms-2">(127 reviews)</span>
+                </div>
+              </div>
+
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="border rounded-4 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                      <img
+                        src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&auto=format"
+                        class="rounded-circle me-3"
+                        width="50"
+                        height="50"
+                        alt="Sarah"
+                      />
+                      <div>
+                        <div class="fw-bold">Sarah Mitchell</div>
+                        <div class="rating">
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="mb-2">
+                      "Absolutely incredible experience! Guide Karim was
+                      knowledgeable and helped us spot a Royal Bengal Tiger! 
+                      The Sundarbans is truly a magical place."
+                    </p>
+                    <small class="text-muted">2 weeks ago</small>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="border rounded-4 p-4">
+                    <div class="d-flex align-items-center mb-3">
+                      <img
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&auto=format"
+                        class="rounded-circle me-3"
+                        width="50"
+                        height="50"
+                        alt="James"
+                      />
+                      <div>
+                        <div class="fw-bold">James Rodriguez</div>
+                        <div class="rating">
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star-fill text-warning"></i>
+                          <i class="bi bi-star text-warning"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="mb-2">
+                      "Great value for money! Perfect for our family adventure.
+                      The traditional wooden boat was comfortable and we saw
+                      amazing wildlife."
+                    </p>
+                    <small class="text-muted">3 weeks ago</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <button class="btn btn-outline-primary">
+                  View All Reviews
+                </button>
+              </div>
             </div>
-            <p class="mb-0">
-              Amazing experience! The boat was clean and the host was very
-              friendly.
-            </p>
           </div>
-          <div class="bg-white rounded-18 shadow p-3 mb-3">
-            <div class="d-flex align-items-center mb-2">
-              <div class="rating me-2"><i class="bi bi-star-fill"></i> 4.5</div>
-              <span class="fw-bold">Bob</span>
-              <span class="text-muted ms-2" style="font-size: 13px"
-                >1 week ago</span
-              >
-            </div>
-            <p class="mb-0">Great value for money. Would book again!</p>
-          </div>
-          <!-- Add more reviews as needed -->
         </div>
       </div>
     </section>

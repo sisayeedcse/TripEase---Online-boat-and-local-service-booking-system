@@ -130,118 +130,660 @@
         <nav class="col-md-3 col-lg-2 dashboard-sidebar d-flex flex-column p-0">
           <div class="p-4">
             <h4 class="mb-4">Provider</h4>
-            <a href="#" class="active"
-              ><i class="bi bi-house-door me-2"></i>My Listings</a
-            >
-            <a href="#"
-              ><i class="bi bi-plus-circle me-2"></i>Add New Listing</a
-            >
-            <a href="#"
-              ><i class="bi bi-clipboard-check me-2"></i>Booking Requests</a
-            >
-            <a href="#"
-              ><i class="bi bi-calendar-event me-2"></i>Availability Calendar</a
-            >
+            <a href="#listings" class="active" data-bs-toggle="pill" data-bs-target="#listings" role="tab">My Listings</a>
+            <a href="#add-listing" data-bs-toggle="pill" data-bs-target="#add-listing" role="tab">Add Listing</a>
+            <a href="#bookings" data-bs-toggle="pill" data-bs-target="#bookings" role="tab">Bookings</a>
+            <a href="#earnings" data-bs-toggle="pill" data-bs-target="#earnings" role="tab">Earnings</a>
           </div>
         </nav>
         <!-- Main Content -->
         <main class="col-md-9 col-lg-10 dashboard-content">
-          <h3 class="mb-4">Welcome, Provider!</h3>
-          <div class="row g-4">
-            <!-- Listings Cards -->
-            <div class="col-md-6 col-lg-4">
-              <div class="card p-3 mb-3">
-                <img
-                  src="../assets/img/boat1.jpg"
-                  alt="Boat"
-                  class="rounded-18 mb-2"
-                  style="width: 100%; height: 120px; object-fit: cover"
-                />
-                <div class="fw-bold">Sunny Lake Boat</div>
-                <div class="text-muted mb-2" style="font-size: 14px">
-                  $40/night
+          <!-- Tab Content -->
+          <div class="tab-content" id="v-pills-tabContent">
+            <!-- Dashboard Tab -->
+            <div class="tab-pane fade show active" id="v-pills-dashboard" role="tabpanel">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                  <h3>Dashboard Overview</h3>
+                  <p class="text-muted mb-0">Monitor your business performance</p>
                 </div>
-                <button class="btn btn-outline-primary btn-sm">Edit</button>
+              </div>
+
+              <!-- Dashboard Stats -->
+              <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-primary mb-2">
+                      <i class="bi bi-house-door fs-2"></i>
+                    </div>
+                    <h5 class="mb-1">8</h5>
+                    <small class="text-muted">Active Listings</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-success mb-2">
+                      <i class="bi bi-calendar-check fs-2"></i>
+                    </div>
+                    <h5 class="mb-1">24</h5>
+                    <small class="text-muted">Total Bookings</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-info mb-2">
+                      <i class="bi bi-currency-dollar fs-2"></i>
+                    </div>
+                    <h5 class="mb-1">৳2,450</h5>
+                    <small class="text-muted">Monthly Earnings</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-warning mb-2">
+                      <i class="bi bi-star fs-2"></i>
+                    </div>
+                    <h5 class="mb-1">4.7</h5>
+                    <small class="text-muted">Average Rating</small>
+                  </div>
+                </div>
               </div>
             </div>
-            <!-- Add more listing cards as needed -->
-            <!-- Booking Requests Table -->
-            <div class="col-12">
-              <div class="card p-3 mb-4">
-                <h5>Booking Requests</h5>
-                <table class="table table-sm">
-                  <thead>
-                    <tr>
-                      <th>Traveler</th>
-                      <th>Service</th>
-                      <th>Date</th>
-                      <th>Status</th>
-                      <th>Action</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Jane Smith</td>
-                      <td>Sunny Lake Boat</td>
-                      <td>Oct 5, 2025</td>
-                      <td><span class="badge bg-warning">Pending</span></td>
-                      <td>
-                        <button class="btn btn-success btn-sm">Approve</button>
-                        <button class="btn btn-danger btn-sm">Reject</button>
-                      </td>
-                    </tr>
-                    <!-- Add more rows as needed -->
-                  </tbody>
-                </table>
+
+            <!-- Listings Tab -->
+            <div class="tab-pane fade" id="v-pills-listings" role="tabpanel">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                  <h3>My Listings</h3>
+                  <p class="text-muted mb-0">Manage your accommodations and services</p>
+                </div>
+                <button class="btn btn-primary">
+                  <i class="bi bi-plus-circle me-2"></i>Add New Listing
+                </button>
               </div>
-            </div>
-            <!-- Add New Listing Form -->
-            <div class="col-12">
-              <div class="card p-3">
-                <h5>Add New Listing</h5>
-                <form>
-                  <div class="row g-2">
-                    <div class="col-md-4 mb-2">
-                      <input
-                        type="text"
-                        class="form-control"
-                        placeholder="Title"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-4 mb-2">
-                      <input
-                        type="number"
-                        class="form-control"
-                        placeholder="Price per night"
-                        required
-                      />
-                    </div>
-                    <div class="col-md-4 mb-2">
-                      <select class="form-select" required>
-                        <option value="">Service Type</option>
-                        <option>Boat</option>
-                        <option>Room</option>
-                      </select>
-                    </div>
-                    <div class="col-12 mb-2">
-                      <textarea
-                        class="form-control"
-                        placeholder="Description"
-                        rows="2"
-                        required
-                      ></textarea>
-                    </div>
-                    <div class="col-12 mb-2">
-                      <input type="file" class="form-control" />
-                    </div>
-                    <div class="col-12">
-                      <button type="submit" class="btn btn-primary">
-                        Add Listing
-                      </button>
+              
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm rounded-3">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=200&fit=crop&auto=format" class="card-img-top rounded-top-3" style="height: 200px; object-fit: cover;" alt="Luxury Yacht">
+                    <div class="card-body">
+                      <h5 class="card-title">Luxury Sailing Yacht</h5>
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-primary fw-bold">৳250/day</span>
+                        <span class="badge bg-success">Active</span>
+                      </div>
+                      <div class="d-flex justify-content-between text-muted">
+                        <small><i class="bi bi-geo-alt me-1"></i>Dhaka</small>
+                        <small><i class="bi bi-star-fill text-warning me-1"></i>4.8</small>
+                      </div>
                     </div>
                   </div>
-                </form>
+                </div>
+                <div class="col-md-6">
+                  <div class="card border-0 shadow-sm rounded-3">
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=400&h=200&fit=crop&auto=format" class="card-img-top rounded-top-3" style="height: 200px; object-fit: cover;" alt="Mountain Lodge">
+                    <div class="card-body">
+                      <h5 class="card-title">Mountain Lodge</h5>
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-primary fw-bold">৳120/night</span>
+                        <span class="badge bg-warning">Pending</span>
+                      </div>
+                      <div class="d-flex justify-content-between text-muted">
+                        <small><i class="bi bi-geo-alt me-1"></i>Cox's Bazar</small>
+                        <small><i class="bi bi-star-fill text-warning me-1"></i>4.5</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Add Listing Tab -->
+            <div class="tab-pane fade" id="v-pills-add-listing" role="tabpanel">
+              <div class="mb-4">
+                <h3>Add New Listing</h3>
+                <p class="text-muted mb-0">Create a new accommodation or service</p>
+              </div>
+              
+              <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-4">
+                  <form class="row g-4">
+                    <div class="col-12">
+                      <label class="form-label">Listing Title</label>
+                      <input type="text" class="form-control" placeholder="Enter a catchy title" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Category</label>
+                      <select class="form-select" required>
+                        <option value="">Select category</option>
+                        <option value="accommodation">Accommodation</option>
+                        <option value="transport">Transport</option>
+                        <option value="experience">Experience</option>
+                      </select>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Location</label>
+                      <input type="text" class="form-control" placeholder="Enter location" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Price per Day</label>
+                      <div class="input-group">
+                        <span class="input-group-text">৳</span>
+                        <input type="number" class="form-control" placeholder="0.00" required>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label">Capacity</label>
+                      <input type="number" class="form-control" placeholder="Maximum guests" required>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label">Description</label>
+                      <textarea class="form-control" rows="4" placeholder="Describe your listing..." required></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" class="btn btn-primary btn-lg">
+                        <i class="bi bi-plus-circle me-2"></i>Create Listing
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bookings Tab -->
+            <div class="tab-pane fade" id="v-pills-bookings" role="tabpanel">
+              <div class="mb-4">
+                <h3>Booking Management</h3>
+                <p class="text-muted mb-0">Track and manage your reservations</p>
+              </div>
+              
+              <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-0">
+                  <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                      <thead class="table-light">
+                        <tr>
+                          <th class="border-0 p-3">Guest</th>
+                          <th class="border-0 p-3">Listing</th>
+                          <th class="border-0 p-3">Dates</th>
+                          <th class="border-0 p-3">Amount</th>
+                          <th class="border-0 p-3">Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td class="p-3">
+                            <div class="d-flex align-items-center">
+                              <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=40&h=40&fit=crop&auto=format" class="rounded-circle me-3" width="40" height="40" alt="Guest">
+                              <div>
+                                <div class="fw-medium">Rahman Ahmed</div>
+                                <small class="text-muted">rahman@email.com</small>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="p-3">Luxury Sailing Yacht</td>
+                          <td class="p-3">
+                            <small>Dec 15 - Dec 17</small>
+                          </td>
+                          <td class="p-3 fw-bold">৳750</td>
+                          <td class="p-3">
+                            <span class="badge bg-success">Confirmed</span>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="p-3">
+                            <div class="d-flex align-items-center">
+                              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b566?w=40&h=40&fit=crop&auto=format" class="rounded-circle me-3" width="40" height="40" alt="Guest">
+                              <div>
+                                <div class="fw-medium">Fatima Khan</div>
+                                <small class="text-muted">fatima@email.com</small>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="p-3">Mountain Lodge</td>
+                          <td class="p-3">
+                            <small>Dec 20 - Dec 22</small>
+                          </td>
+                          <td class="p-3 fw-bold">৳360</td>
+                          <td class="p-3">
+                            <span class="badge bg-warning">Pending</span>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Earnings Tab -->
+            <div class="tab-pane fade" id="v-pills-earnings" role="tabpanel">
+              <div class="mb-4">
+                <h3>Earnings Analytics</h3>
+                <p class="text-muted mb-0">Track your revenue and performance</p>
+              </div>
+              
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-success mb-2">
+                      <i class="bi bi-currency-dollar fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">৳12,450</h4>
+                    <small class="text-muted">Total Earnings</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-primary mb-2">
+                      <i class="bi bi-calendar-month fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">৳2,450</h4>
+                    <small class="text-muted">This Month</small>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card border-0 shadow-sm rounded-3 p-3 text-center">
+                    <div class="text-info mb-2">
+                      <i class="bi bi-graph-up fs-1"></i>
+                    </div>
+                    <h4 class="mb-1">+15%</h4>
+                    <small class="text-muted">Growth Rate</small>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="card border-0 shadow-sm rounded-3 mt-4">
+                <div class="card-body">
+                  <h5 class="mb-3">Recent Transactions</h5>
+                  <div class="list-group list-group-flush">
+                    <div class="list-group-item border-0 px-0 py-3">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                          <div class="fw-medium">Luxury Yacht Booking</div>
+                          <small class="text-muted">Dec 15, 2023</small>
+                        </div>
+                        <div class="text-success fw-bold">+৳750</div>
+                      </div>
+                    </div>
+                    <div class="list-group-item border-0 px-0 py-3">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                          <div class="fw-medium">Mountain Lodge Booking</div>
+                          <small class="text-muted">Dec 12, 2023</small>
+                        </div>
+                        <div class="text-success fw-bold">+৳360</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </main>
+            <div class="col-lg-8">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div
+                  class="card-header bg-transparent border-0 p-4 pb-0 d-flex justify-content-between align-items-center"
+                >
+                  <h5 class="mb-0">My Listings</h5>
+                  <button class="btn btn-primary btn-sm">
+                    <i class="bi bi-plus-circle me-2"></i>Add New
+                  </button>
+                </div>
+                <div class="card-body p-4">
+                  <div class="row g-3">
+                    <!-- Listing 1 -->
+                    <div class="col-md-6">
+                      <div class="card border rounded-4 p-3">
+                        <img
+                          src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=300&h=180&fit=crop&auto=format"
+                          alt="Luxury Yacht"
+                          class="rounded-3 mb-3"
+                          style="width: 100%; height: 150px; object-fit: cover"
+                        />
+                        <h6 class="mb-2">Luxury Sailing Yacht</h6>
+                        <div
+                          class="d-flex justify-content-between align-items-center mb-2"
+                        >
+                          <span class="text-primary fw-bold">$89/day</span>
+                          <div class="rating">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <span class="small">4.9 (127)</span>
+                          </div>
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center"
+                        >
+                          <span class="badge bg-success">Active</span>
+                          <div>
+                            <button class="btn btn-outline-primary btn-sm me-1">
+                              Edit
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm">
+                              View
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Listing 2 -->
+                    <div class="col-md-6">
+                      <div class="card border rounded-4 p-3">
+                        <img
+                          src="https://images.unsplash.com/photo-1581464647204-8bb69e7ac0f5?w=300&h=180&fit=crop&auto=format"
+                          alt="Speed Boat"
+                          class="rounded-3 mb-3"
+                          style="width: 100%; height: 150px; object-fit: cover"
+                        />
+                        <h6 class="mb-2">Adventure Speedboat</h6>
+                        <div
+                          class="d-flex justify-content-between align-items-center mb-2"
+                        >
+                          <span class="text-primary fw-bold">$75/day</span>
+                          <div class="rating">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <span class="small">4.8 (156)</span>
+                          </div>
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center"
+                        >
+                          <span class="badge bg-success">Active</span>
+                          <div>
+                            <button class="btn btn-outline-primary btn-sm me-1">
+                              Edit
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm">
+                              View
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Listing 3 -->
+                    <div class="col-md-6">
+                      <div class="card border rounded-4 p-3">
+                        <img
+                          src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=300&h=180&fit=crop&auto=format"
+                          alt="Mountain Cabin"
+                          class="rounded-3 mb-3"
+                          style="width: 100%; height: 150px; object-fit: cover"
+                        />
+                        <h6 class="mb-2">Cozy Mountain Cabin</h6>
+                        <div
+                          class="d-flex justify-content-between align-items-center mb-2"
+                        >
+                          <span class="text-primary fw-bold">$65/night</span>
+                          <div class="rating">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <span class="small">4.7 (89)</span>
+                          </div>
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center"
+                        >
+                          <span class="badge bg-warning text-dark"
+                            >Pending Review</span
+                          >
+                          <div>
+                            <button class="btn btn-outline-primary btn-sm me-1">
+                              Edit
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm">
+                              View
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Listing 4 -->
+                    <div class="col-md-6">
+                      <div class="card border rounded-4 p-3">
+                        <img
+                          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=300&h=180&fit=crop&auto=format"
+                          alt="Hotel Suite"
+                          class="rounded-3 mb-3"
+                          style="width: 100%; height: 150px; object-fit: cover"
+                        />
+                        <h6 class="mb-2">Boutique Hotel Suite</h6>
+                        <div
+                          class="d-flex justify-content-between align-items-center mb-2"
+                        >
+                          <span class="text-primary fw-bold">$95/night</span>
+                          <div class="rating">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <span class="small">4.8 (167)</span>
+                          </div>
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center"
+                        >
+                          <span class="badge bg-success">Active</span>
+                          <div>
+                            <button class="btn btn-outline-primary btn-sm me-1">
+                              Edit
+                            </button>
+                            <button class="btn btn-outline-secondary btn-sm">
+                              View
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Booking Requests & Quick Actions -->
+            <div class="col-lg-4">
+              <!-- Booking Requests -->
+              <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h6 class="mb-0">Recent Booking Requests</h6>
+                </div>
+                <div class="card-body p-4">
+                  <!-- Request 1 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&auto=format"
+                      class="rounded-circle me-3"
+                      width="50"
+                      height="50"
+                      alt="Jane Smith"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Jane Smith</h6>
+                      <small class="text-muted">Luxury Sailing Yacht</small>
+                      <div class="small text-muted">Oct 15-17, 2025</div>
+                    </div>
+                  </div>
+                  <div class="d-grid gap-2 d-md-flex">
+                    <button class="btn btn-success btn-sm flex-fill">
+                      Accept
+                    </button>
+                    <button class="btn btn-outline-danger btn-sm flex-fill">
+                      Decline
+                    </button>
+                  </div>
+
+                  <!-- Request 2 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3 mt-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop&auto=format"
+                      class="rounded-circle me-3"
+                      width="50"
+                      height="50"
+                      alt="Mike Chen"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Mike Chen</h6>
+                      <small class="text-muted">Adventure Speedboat</small>
+                      <div class="small text-muted">Nov 2, 2025</div>
+                    </div>
+                  </div>
+                  <div class="d-grid gap-2 d-md-flex">
+                    <button class="btn btn-success btn-sm flex-fill">
+                      Accept
+                    </button>
+                    <button class="btn btn-outline-danger btn-sm flex-fill">
+                      Decline
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quick Actions -->
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h6 class="mb-0">Quick Actions</h6>
+                </div>
+                <div class="card-body p-4">
+                  <div class="list-group list-group-flush">
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-plus-circle me-3 text-primary"></i>Add New
+                      Listing
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-calendar-event me-3 text-success"></i
+                      >Manage Calendar
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-graph-up me-3 text-info"></i>View
+                      Analytics
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-star me-3 text-warning"></i>Reviews &
+                      Ratings
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-currency-dollar me-3 text-success"></i
+                      >Earnings Report
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add New Listing Form -->
+          <div class="row mt-5">
+            <div class="col-12">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">Add New Listing</h5>
+                </div>
+                <div class="card-body p-4">
+                  <form>
+                    <div class="row g-4">
+                      <div class="col-md-6">
+                        <label class="form-label fw-medium"
+                          >Listing Title</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control form-control-lg"
+                          placeholder="e.g. Luxury Beachfront Villa"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-label fw-medium"
+                          >Price per Day/Night</label
+                        >
+                        <div class="input-group">
+                          <span class="input-group-text">$</span>
+                          <input
+                            type="number"
+                            class="form-control form-control-lg"
+                            placeholder="89"
+                            required
+                          />
+                        </div>
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-label fw-medium">Service Type</label>
+                        <select class="form-select form-select-lg" required>
+                          <option value="">Choose type</option>
+                          <option value="boat">Boats & Watercraft</option>
+                          <option value="room">Rooms & Stays</option>
+                          <option value="experience">Unique Experience</option>
+                        </select>
+                      </div>
+                      <div class="col-md-4">
+                        <label class="form-label fw-medium">Location</label>
+                        <input
+                          type="text"
+                          class="form-control form-control-lg"
+                          placeholder="City, State"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-4">
+                        <label class="form-label fw-medium"
+                          >Maximum Guests</label
+                        >
+                        <input
+                          type="number"
+                          class="form-control form-control-lg"
+                          placeholder="6"
+                          min="1"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-4">
+                        <label class="form-label fw-medium"
+                          >Upload Photos</label
+                        >
+                        <input
+                          type="file"
+                          class="form-control form-control-lg"
+                          multiple
+                          accept="image/*"
+                        />
+                      </div>
+                      <div class="col-12">
+                        <label class="form-label fw-medium">Description</label>
+                        <textarea
+                          class="form-control"
+                          placeholder="Describe your listing, amenities, and what makes it special..."
+                          rows="4"
+                          required
+                        ></textarea>
+                      </div>
+                      <div class="col-12">
+                        <button
+                          type="submit"
+                          class="btn btn-primary btn-lg px-5"
+                        >
+                          <i class="bi bi-plus-circle me-2"></i>Create Listing
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
               </div>
             </div>
           </div>

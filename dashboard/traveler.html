@@ -37,9 +37,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link" href="../index.html">
-                <i class="bi bi-house-door me-1"></i>Home
-              </a>
+              <a class="nav-link" href="../index.html"> Home </a>
             </li>
             <li class="nav-item dropdown">
               <a
@@ -48,12 +46,12 @@
                 role="button"
                 data-bs-toggle="dropdown"
               >
-                <i class="bi bi-search me-1"></i>Services
+                Services
               </a>
               <ul class="dropdown-menu">
                 <li>
                   <a class="dropdown-item" href="../pages/search.html">
-                    <i class="bi bi-compass me-2"></i>Explore All
+                    Explore All
                   </a>
                 </li>
                 <li><hr class="dropdown-divider" /></li>
@@ -62,7 +60,7 @@
                     class="dropdown-item"
                     href="../pages/search.html?type=boat"
                   >
-                    <i class="bi bi-water me-2"></i>Boats & Watercraft
+                    Boats & Watercraft
                   </a>
                 </li>
                 <li>
@@ -70,20 +68,16 @@
                     class="dropdown-item"
                     href="../pages/search.html?type=room"
                   >
-                    <i class="bi bi-building me-2"></i>Rooms & Stays
+                    Rooms & Stays
                   </a>
                 </li>
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="../pages/about.html">
-                <i class="bi bi-info-circle me-1"></i>About
-              </a>
+              <a class="nav-link" href="../pages/about.html"> About </a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="../pages/contact.html">
-                <i class="bi bi-envelope me-1"></i>Contact
-              </a>
+              <a class="nav-link" href="../pages/contact.html"> Contact </a>
             </li>
           </ul>
           <ul class="navbar-nav mb-2 mb-lg-0">
@@ -129,72 +123,377 @@
         <!-- Sidebar -->
         <nav class="col-md-3 col-lg-2 dashboard-sidebar d-flex flex-column p-0">
           <div class="p-4">
-            <h4 class="mb-4">Traveler</h4>
-            <a href="#" class="active"
-              ><i class="bi bi-person-circle me-2"></i>Profile</a
-            >
-            <a href="#"><i class="bi bi-calendar-check me-2"></i>My Bookings</a>
-            <a href="#"><i class="bi bi-star me-2"></i>Reviews</a>
+            <h4 class="mb-4">Dashboard</h4>
+            <a href="#profile" class="active" data-bs-toggle="pill" data-bs-target="#profile" role="tab">Profile</a>
+            <a href="#bookings" data-bs-toggle="pill" data-bs-target="#bookings" role="tab">My Bookings</a>
+            <a href="#reviews" data-bs-toggle="pill" data-bs-target="#reviews" role="tab">Reviews</a>
+            <a href="#favorites" data-bs-toggle="pill" data-bs-target="#favorites" role="tab">Favorites</a>
           </div>
         </nav>
         <!-- Main Content -->
         <main class="col-md-9 col-lg-10 dashboard-content">
-          <h3 class="mb-4">Welcome, Traveler!</h3>
-          <div class="row g-4">
-            <!-- Upcoming Bookings -->
-            <div class="col-md-6">
-              <div class="card p-3">
-                <h5>Upcoming Booking</h5>
-                <div class="d-flex align-items-center mb-2">
-                  <img
-                    src="../assets/img/boat1.jpg"
-                    alt="Boat"
-                    class="rounded-18 me-3"
-                    style="width: 60px; height: 60px; object-fit: cover"
-                  />
-                  <div>
-                    <div class="fw-bold">Sunny Lake Boat</div>
-                    <div class="text-muted" style="font-size: 14px">
-                      Oct 5, 2025
+          <!-- Welcome Header -->
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <h2 class="mb-1">Welcome back, Jane!</h2>
+              <p class="text-muted mb-0">Manage your travel experiences</p>
+            </div>
+            <img
+              src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&auto=format"
+              class="rounded-circle"
+              width="60"
+              height="60"
+              alt="Profile"
+            />
+          </div>
+
+          <!-- Tab Content -->
+          <div class="tab-content" id="dashboardTabs">
+            
+            <!-- Profile Tab -->
+            <div class="tab-pane fade show active" id="profile" role="tabpanel">
+              <!-- Quick Stats -->
+              <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                    <h5 class="text-primary mb-1">12</h5>
+                    <small class="text-muted">Total Bookings</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                    <h5 class="text-success mb-1">2</h5>
+                    <small class="text-muted">Upcoming</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                    <h5 class="text-info mb-1">4.8</h5>
+                    <small class="text-muted">Rating</small>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="card border-0 shadow-sm rounded-4 p-3 text-center">
+                    <h5 class="text-warning mb-1">8</h5>
+                    <small class="text-muted">Favorites</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recent Activity -->
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">Recent Activity</h5>
+                </div>
+                <div class="card-body p-4">
+                  <!-- Booking Item 1 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=80&h=80&fit=crop&auto=format"
+                      alt="Sundarbans Safari"
+                      class="rounded-3 me-3"
+                      style="width: 80px; height: 80px; object-fit: cover"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Sundarbans Wildlife Safari</h6>
+                      <p class="text-muted mb-1 small">
+                        October 15, 2025 • 2 days
+                      </p>
+                      <div class="d-flex align-items-center">
+                        <span class="badge bg-success me-2">Confirmed</span>
+                        <small class="text-primary fw-medium"
+                          >৳9,000 total</small
+                        >
+                      </div>
+                    </div>
+                    <div class="text-end">
+                      <button class="btn btn-outline-primary btn-sm">
+                        View Details
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Booking Item 2 -->
+                  <div
+                    class="d-flex align-items-center p-3 border rounded-4 mb-3"
+                  >
+                    <img
+                      src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=80&h=80&fit=crop&auto=format"
+                      alt="Sylhet Tea Gardens"
+                      class="rounded-3 me-3"
+                      style="width: 80px; height: 80px; object-fit: cover"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Sylhet Tea Garden Tour</h6>
+                      <p class="text-muted mb-1 small">
+                        November 2, 2025 • 3 days
+                      </p>
+                      <div class="d-flex align-items-center">
+                        <span class="badge bg-warning text-dark me-2"
+                          >Pending</span
+                        >
+                        <small class="text-primary fw-medium"
+                          >৳9,750 total</small
+                        >
+                      </div>
+                    </div>
+                    <div class="text-end">
+                      <button class="btn btn-outline-primary btn-sm">
+                        View Details
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="text-center">
+                    <a href="../pages/search.html" class="btn btn-primary btn-sm">
+                      Book New Experience
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bookings Tab -->
+            <div class="tab-pane fade" id="bookings" role="tabpanel">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">My Bookings</h5>
+                </div>
+                <div class="card-body p-4">
+                  <div class="d-flex align-items-center p-3 border rounded-4 mb-3">
+                    <img
+                      src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=60&h=60&fit=crop&auto=format"
+                      alt="Sundarbans Safari"
+                      class="rounded-3 me-3"
+                      style="width: 60px; height: 60px; object-fit: cover"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Sundarbans Wildlife Safari</h6>
+                      <p class="text-muted mb-1 small">October 15, 2025 • 2 days</p>
+                      <span class="badge bg-success me-2">Confirmed</span>
+                      <small class="text-primary fw-medium">৳9,000</small>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center p-3 border rounded-4 mb-3">
+                    <img
+                      src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=60&h=60&fit=crop&auto=format"
+                      alt="Sylhet Tea Gardens"
+                      class="rounded-3 me-3"
+                      style="width: 60px; height: 60px; object-fit: cover"
+                    />
+                    <div class="flex-grow-1">
+                      <h6 class="mb-1">Sylhet Tea Garden Tour</h6>
+                      <p class="text-muted mb-1 small">November 2, 2025 • 3 days</p>
+                      <span class="badge bg-warning text-dark me-2">Pending</span>
+                      <small class="text-primary fw-medium">৳9,750</small>
                     </div>
                   </div>
                 </div>
-                <button class="btn btn-primary btn-sm">View Details</button>
               </div>
             </div>
-            <!-- Profile Info -->
-            <div class="col-md-6">
-              <div class="card p-3">
-                <h5>Profile Info</h5>
-                <div><strong>Name:</strong> Jane Smith</div>
-                <div><strong>Email:</strong> jane@email.com</div>
-                <div><strong>Role:</strong> Traveler</div>
-              </div>
-            </div>
-          </div>
-          <!-- Booking History -->
-          <div class="mt-5">
-            <h5>Past Bookings</h5>
-            <div class="card p-3 mb-2">
-              <div class="d-flex align-items-center mb-2">
-                <img
-                  src="../assets/img/room1.jpg"
-                  alt="Room"
-                  class="rounded-18 me-3"
-                  style="width: 50px; height: 50px; object-fit: cover"
-                />
-                <div>
-                  <div class="fw-bold">Cozy Riverside Room</div>
-                  <div class="text-muted" style="font-size: 14px">
-                    Sep 10, 2025
+
+            <!-- Reviews Tab -->
+            <div class="tab-pane fade" id="reviews" role="tabpanel">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">My Reviews</h5>
+                </div>
+                <div class="card-body p-4">
+                  <div class="border rounded-4 p-3 mb-3">
+                    <div class="d-flex justify-content-between align-items-start mb-2">
+                      <h6 class="mb-0">Sundarbans Wildlife Safari</h6>
+                      <div class="text-warning">★★★★★</div>
+                    </div>
+                    <p class="text-muted small mb-0">"Amazing experience! Saw the Royal Bengal Tiger."</p>
                   </div>
                 </div>
               </div>
-              <button class="btn btn-outline-primary btn-sm">
-                View Details
-              </button>
             </div>
-            <!-- Add more booking history cards as needed -->
+
+            <!-- Favorites Tab -->
+            <div class="tab-pane fade" id="favorites" role="tabpanel">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">Favorite Experiences</h5>
+                </div>
+                <div class="card-body p-4">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="card border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=300&h=150&fit=crop&auto=format" class="card-img-top" alt="Sundarbans">
+                        <div class="card-body p-3">
+                          <h6 class="mb-1">Sundarbans Safari</h6>
+                          <small class="text-muted">৳4,500/day</small>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="card border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=150&fit=crop&auto=format" class="card-img-top" alt="Tea Gardens">
+                        <div class="card-body p-3">
+                          <h6 class="mb-1">Tea Garden Lodge</h6>
+                          <small class="text-muted">৳2,800/night</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div> <!-- End Tab Content -->
+
+            <!-- Quick Actions & Profile -->
+            <div class="col-lg-4">
+              <!-- Profile Card -->
+              <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-body p-4 text-center">
+                  <img
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&auto=format"
+                    class="rounded-circle mb-3"
+                    width="100"
+                    height="100"
+                    alt="Jane Smith"
+                  />
+                  <h5 class="mb-1">Jane Smith</h5>
+                  <p class="text-muted mb-3">Adventurous Traveler</p>
+                  <div class="row text-center">
+                    <div class="col-4">
+                      <strong class="d-block">12</strong>
+                      <small class="text-muted">Trips</small>
+                    </div>
+                    <div class="col-4">
+                      <strong class="d-block">4.8★</strong>
+                      <small class="text-muted">Rating</small>
+                    </div>
+                    <div class="col-4">
+                      <strong class="d-block">2y</strong>
+                      <small class="text-muted">Member</small>
+                    </div>
+                  </div>
+                  <button class="btn btn-outline-primary w-100 mt-3">
+                    Edit Profile
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quick Actions -->
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h6 class="mb-0">Quick Actions</h6>
+                </div>
+                <div class="card-body p-4">
+                  <div class="list-group list-group-flush">
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-search me-3 text-primary"></i>Find
+                      Experiences
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-calendar-check me-3 text-success"></i>View
+                      All Bookings
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-heart me-3 text-danger"></i>My Favorites
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-star me-3 text-warning"></i>Write Review
+                    </a>
+                    <a
+                      href="#"
+                      class="list-group-item list-group-item-action border-0 px-0"
+                    >
+                      <i class="bi bi-headset me-3 text-info"></i>Help & Support
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="row mt-5">
+            <div class="col-12">
+              <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-transparent border-0 p-4 pb-0">
+                  <h5 class="mb-0">Recent Activity</h5>
+                </div>
+                <div class="card-body p-4">
+                  <div class="row g-4">
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-start p-3 bg-light rounded-4"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1582880116301-a14b0e3ccf8b?w=60&h=60&fit=crop&auto=format"
+                          alt="Beach Villa"
+                          class="rounded-3 me-3"
+                          style="width: 60px; height: 60px; object-fit: cover"
+                        />
+                        <div class="flex-grow-1">
+                          <h6 class="mb-1">Beachfront Villa Completed</h6>
+                          <p class="text-muted mb-1 small">
+                            Amazing stay with ocean views
+                          </p>
+                          <div class="d-flex align-items-center">
+                            <div class="rating me-2">
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                            </div>
+                            <small class="text-muted">2 weeks ago</small>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <div
+                        class="d-flex align-items-start p-3 bg-light rounded-4"
+                      >
+                        <img
+                          src="https://images.unsplash.com/photo-1581464647204-8bb69e7ac0f5?w=60&h=60&fit=crop&auto=format"
+                          alt="Speed Boat"
+                          class="rounded-3 me-3"
+                          style="width: 60px; height: 60px; object-fit: cover"
+                        />
+                        <div class="flex-grow-1">
+                          <h6 class="mb-1">Speedboat Adventure Completed</h6>
+                          <p class="text-muted mb-1 small">
+                            Thrilling water sports experience
+                          </p>
+                          <div class="d-flex align-items-center">
+                            <div class="rating me-2">
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star-fill text-warning"></i>
+                              <i class="bi bi-star text-warning"></i>
+                            </div>
+                            <small class="text-muted">1 month ago</small>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </main>
       </div>
